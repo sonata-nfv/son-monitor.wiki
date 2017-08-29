@@ -4,4 +4,4 @@
 * [[Introduction]] 
 * [[Architecture]]
 * [[Installation]]
-* [[Usage]] 
+* [[Build and install]] 
