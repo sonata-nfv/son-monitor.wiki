@@ -2,6 +2,8 @@
 
 The SONATA monitoring framework collects and processes data from several sources, providing the developer the ability to activate metrics and thresholds in order to capture generic or service-specific behaviour. Moreover, the developer can define rules based on metrics gathered from one or more VNFs deployed in one or more NFVIs in order to receive notifications in real time. In general, the developer is able to subscribe to a message queue or he can get the alert notifications by email and/or SMS on his smartphone. Most importantly, monitoring data and alerts are also accessible through a RESTful API or directly accessing a websocket URL. The internal architecture of Monitoring Framework is depicted in the following figure.
 
+<p align="center"><img src="https://github.com/sonata-nfv/son-monitor/wiki/images/son-mon-arch.png" width="75%" height="75%" />
+
 ### Data Collection 
 
 In the implemented framework, there are four different types of sources for collecting data: 1) container exporter which runs inside the container of the VNFs to collect data from its performance, 2) VM exporter that collects data from Virtual Machines (VMs) hosting VNFs, 3) OpenFlow exporter which utilizes OpenDayLight API to collect data from the OpenFlow controller, and 4) OpenStack exporter that has also been developed as a software module that uses OpenStack API to collect data from all OpenStack components.
