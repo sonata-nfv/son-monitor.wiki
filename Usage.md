@@ -1,4 +1,4 @@
-# Usage
+
 
 Monitoring manager is a Django-based server that offers RESTful APIs to the users with respect to the monitoring data of their instantiated 5G services, including: 
 1. The relation among services, network functions, NFVIs and users 
