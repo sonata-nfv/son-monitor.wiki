@@ -1,12 +1,12 @@
 # Installation
 
-Sonata's Monitoring framework can be installed either as part of the Service Platform by executing the son-install script (recommended) or in as stand alone component following the manual installation process. 
+Sonata's Monitoring framework can be installed either as part of the Service Platform by executing the son-install script (recommended) or using the source code. 
 
 ## 1. Sonata Service Platform installation (recommended)
 In order to proceed with the full installation of the Service Platform, you must follow installation guide in the [son-install](https://github.com/sonata-nfv/son-install/wiki)
     
 
-## 2. Manual installation
+## 2. Source code installation
 ### Prerequisites
 Docker >= 1.13
 
