@@ -3,5 +3,5 @@
 # Sonata Monitoring System 
 * [[Introduction]] 
 * [[Architecture]]
-* [[Installation]]
+* [[Build and Run]]
 * [[Usage]] 
