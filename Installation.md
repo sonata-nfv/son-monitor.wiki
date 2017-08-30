@@ -12,7 +12,14 @@ Docker >= 1.13
 
 ### Get source code
 
+    git clone https://github.com/sonata-nfv/son-monitor.git
+
 ### Build docker containers
+
+    cd son-monitor
+    docker build -f pushgatway/Dockerfile -t son-monitor-pushgateway .
+    docker build -f prometheus/Dockerfile -t son-monitor-prometheus .
+    docker build -f manager/Dockerfile -t son-monitor-manager .
 
 ### Run Monitoring Framework
 
