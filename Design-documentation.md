@@ -7,7 +7,7 @@ The SONATA monitoring framework collects and processes data from several sources
 ## Data Collection 
 ## Components
 * [Push Gateway](Pushgateway)
-* [[Prometheus Monitoring Server]]
+* [Prometheus Monitoring Server](Prometheus)
 * [[Monitoring Manager]]
 * [[Alert Manager]] 
 * [[Websocker server]]
