@@ -6,9 +6,9 @@ The SONATA monitoring framework collects and processes data from several sources
 
 ## Data Collection 
 ## Components
-### Push Gateway
-### Prometheus Monitoring Server
-### Monitoring Manager
-### Alert Manager
-### Websocker server
-### SNMP Manager
+* [[Push Gateway]] 
+* [[Prometheus Monitoring Server]]
+* [[Monitoring Manager]]
+* [[Alert Manager]] 
+* [[Websocker server]]
+* [[SNMP Manager]]
