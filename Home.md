@@ -2,6 +2,6 @@
 
 # Sonata Monitoring System 
 * [[Introduction]] 
-* [[Architecture]]
-* [[Build and Run]]
-* [[Usage]] 
+* [[Design documentation]]
+* [[Usage documentation]]
+* [[API reference]] 
