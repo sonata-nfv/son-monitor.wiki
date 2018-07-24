@@ -9,4 +9,4 @@ Monitoring manager is a Django-based server that offers RESTful APIs to the user
 
 Monitoring Manager's RESTFul api documentation provided via a Swager UI which is available at [http://<sonata_sp_ip>:8000/docs/](http://sp.int3.sonata-nfv.eu:8000/docs/)
 
-<p align="center"><img src="https://github.com/sonata-nfv/son-monitor/wiki/images/swager.png" width="75%" height="75%"/>
+<p align="center"><img src="https://github.com/sonata-nfv/son-monitor/wiki/images/swagger.png" width="75%" height="75%"/>
