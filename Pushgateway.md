@@ -1,1 +1,3 @@
 This component is part of the open source Prometheus monitoring solution that has been adopted and extended to cover the needs of SONATA Monitoring Framework. Push Gateway is utilized so that the exporters/sources use HTTP POST method to “push” monitoring data to the Push Gateway, while Prometheus server collects the data in a predefined time interval. The advantage of this approach is that in the case of the deployment of a new service, there is no need for the Prometheus monitoring server to search for data related to the newly deployed VNF, but rather collect them from the PushGateway.
+
+<p align="center"><img src="https://github.com/sonata-nfv/son-monitor/wiki/images/pushgateway.png" width="75%" height="75%" />
