@@ -2,7 +2,7 @@
 
 5GTango/Sonata Monitoring framework can be installed either as part of the Service Platform by executing an automated installation process (recommended) or using the source code. 
 
-## 1. 5GTango/Sonata Service Platform installation (recommended)
+## 1. Service Platform installation (recommended)
 In order to proceed with the full installation of the Service Platform, you must follow installation guide of the latest release
     
 
@@ -29,6 +29,6 @@ Docker >= 1.13
     docker run -d --name son-monitor-postgres -e POSTGRES_DB=dbname -e POSTGRES_USER=user -e POSTGRES_PASSWORD=pass -p 5433:5432 ntboes/postgres-uuid
     docker run -d --name son-monitor-pushgateway -p 9091:9091 son-monitor-pushgateway
     docker run -d --name son-monitor-prometheus -p 9090:9090 -p 9089:9089 -e RABBIT_URL=<son-broker-ip>:5671 --add-host pushgateway:127.0.0.1 --add-host influx:127.0.0.1 son-monitor-prometheus
-   docker run -d --name son-monitor-snmpmng -e POSTGS_PORT=<postgres_port> -e POSTGS_HOST=<postgres_ip> -e DB_USER_NAME=<user_name> -e DB_USER_PASS=<password> -e PROM_SRV=[\"<pushgateway_url>\"]  registry.sonata-nfv.eu:5000/son-monitor-snmpmng
+    docker run -d --name son-monitor-snmpmng -e POSTGS_PORT=<postgres_port> -e POSTGS_HOST=<postgres_ip> -e DB_USER_NAME=<user_name> -e DB_USER_PASS=<password> -e PROM_SRV=[\"<pushgateway_url>\"] son-monitor-snmpmng
 
  
