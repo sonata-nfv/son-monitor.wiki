@@ -21,6 +21,7 @@ Docker >= 1.13
     docker build -f pushgatway/Dockerfile -t son-monitor-pushgateway .
     docker build -f prometheus/Dockerfile -t son-monitor-prometheus .
     docker build -f manager/Dockerfile -t son-monitor-manager .
+    docker build -f manager/Dockerfile -t son-monitor-snmpmng .
 
 ### Run Monitoring Framework
 
@@ -28,6 +29,6 @@ Docker >= 1.13
     docker run -d --name son-monitor-postgres -e POSTGRES_DB=dbname -e POSTGRES_USER=user -e POSTGRES_PASSWORD=pass -p 5433:5432 ntboes/postgres-uuid
     docker run -d --name son-monitor-pushgateway -p 9091:9091 son-monitor-pushgateway
     docker run -d --name son-monitor-prometheus -p 9090:9090 -p 9089:9089 -e RABBIT_URL=<son-broker-ip>:5671 --add-host pushgateway:127.0.0.1 --add-host influx:127.0.0.1 son-monitor-prometheus
-    docker run -d --name son-monitor-manager --add-host postgsql:127.0.0.1 --add-host prometheus:127.0.0.1 -p 8000:8000 son-monitor-manager
+   docker run -d --name son-monitor-snmpmng -e POSTGS_PORT=<postgres_port> -e POSTGS_HOST=<postgres_ip> -e DB_USER_NAME=<user_name> -e DB_USER_PASS=<password> -e PROM_SRV=[\"<pushgateway_url>\"]  registry.sonata-nfv.eu:5000/son-monitor-snmpmng
 
  
