@@ -11,4 +11,6 @@ Monitoring Manager's RESTFul api documentation provided via a Swager UI which is
 
 <p align="center"><img src="https://github.com/sonata-nfv/son-monitor/wiki/images/swagger.png" width="75%" height="75%"/>
 
-and in [5Gtango documentation](https://sonata-nfv.github.io/tng-doc/) 
+and at [5Gtango documentation](https://sonata-nfv.github.io/tng-doc/) 
+
+<p align="center"><img src="https://github.com/sonata-nfv/son-monitor/wiki/images/tango_swagger.png" width="75%" height="75%"/>
