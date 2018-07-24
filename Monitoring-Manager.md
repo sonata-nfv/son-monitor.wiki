@@ -1,9 +1,9 @@
-<p align="justify"><strong>Monitoring manager</strong> is a Django-based server that offers RESTful APIs  with respect to the monitoring data gathered from the instantiated 5G Network Services. Monitoring manager is the entry point of the monitoring framework and provides all the neseccary functionalities in order to monitor the VNFs, NFVIs and network equipment (ex. SDN switches) during runtime. Some of the provided features are the following:</p> 
+<p align="justify"><strong>Monitoring manager</strong> is a Django-based server that offers RESTful APIs with respect to the monitoring data gathered from the instantiated 5G Network Services. Monitoring manager is the entry point of the monitoring framework and provides all the necessary functionalities in order to monitor the VNFs, NFVIs and network equipment (ex. SDN switches) during runtime. Some of the provided features are the following:</p> 
 
 1. The relation among networks services, network functions, vdus, NFVIs and monitoring data
 2. The ability to add/modify alert rules and thresholds during NS/VNF runtime
 3. The reconfiguration of Prometheus server
-4. Support of mutliple notication actions (ex. Pub/Sub, email, etc) in case of alert generation
+4. Support of multiple notification actions (ex. Pub/Sub, email, etc) in case of alert generation
 5. The definition of a new websocket in order to support real-time monitoring data streaming
 
 The provided Restful APIs documentation is available in each running instance on the Monitoring Manager (http://127.0.0.1:8000/docs) and in [5Gtango documentation](https://sonata-nfv.github.io/tng-doc/)  
