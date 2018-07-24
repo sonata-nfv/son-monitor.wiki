@@ -1,1 +1,3 @@
-Alert Manager is responsible (along with the implementation of a message queuing mechanism, such as RabbitMQ) for sending notifications about firing alerts to the subscribed users. After this notification, the user can take advantage of the API to further investigate the fault or activate a websocket to receive real-time monitoring data.
+<p align="justify"><strong>Alert Manager</strong> is responsible (along with the implementation of a message queuing mechanism, such as RabbitMQ) for sending notifications about firing alerts to the subscribed users. After this notification, the user can take advantage of the API to further investigate the fault or activate a websocket to receive real-time monitoring data.
+
+Alert Manager can send notifications to other components using a Pub/Sub (ex. rabbitMQ) mechanism or it can communicate directly with users by sending notifications via email or sms messages. 
