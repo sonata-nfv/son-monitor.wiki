@@ -4,7 +4,6 @@
 
 <p align="center"><img src="https://github.com/sonata-nfv/son-monitor/wiki/images/son-mon-arch.png" width="75%" height="75%" />
 
-## Data Collection 
 ## Components
 * [Push Gateway](Pushgateway)
 * [Prometheus Monitoring Server](Prometheus)
