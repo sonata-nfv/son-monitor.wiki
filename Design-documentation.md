@@ -11,6 +11,7 @@
 2. VM exporter that collects data from Virtual Machines (VMs) hosting VNFs
 3. OpenFlow exporter which utilizes OpenDayLight API to collect data from the OpenFlow controller
 4. Infrastructure exporters which collect monitoring data from NFVI's services (ex. in case of openstack data from nova, ceilometer etc) 
+5. SNMP exporter that collects data according to the specifications of this standard monitoring approach.
 
 
 ## Components
